@@ -1,0 +1,10 @@
+Postgres SQL
+
+
+todoapp=# create table todos(
+todoapp(# id serial primary key,
+todoapp(# title varchar(255)not nul,
+todoapp(# description text,
+todoapp(# completed_at timestamp  default current_timestamp
+todoapp(# );
+CREATE TABLE
